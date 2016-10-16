@@ -1,1 +1,1 @@
-## ## # ### ## Welcome to the Andela-boot-camp-answers- wiki!
+## Welcome to the Andela-boot-camp-answers- wiki!
